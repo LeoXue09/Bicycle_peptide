@@ -1,0 +1,21 @@
+{
+  "name": "synthetic_zbr_example",
+  "peptide": "ACAAACAACA",
+  "target": "AAAA",
+  "positions": [
+    2,
+    6,
+    9
+  ],
+  "linker": {
+    "ccd": "ZBR",
+    "reactive_atoms": [
+      "C7",
+      "C8",
+      "C9"
+    ],
+    "chemistry_verified": false
+  },
+  "head_to_tail": false,
+  "allow_extra_cys": false
+}
